@@ -1061,13 +1061,21 @@ main {
 
 .chan-card {
   display: block;
+  width: 100%;
   background: var(--panel);
   border: 1px solid var(--line);
   border-radius: 12px;
   padding: 14px 18px;
   text-decoration: none;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
   transition: border-color 0.22s;
 }
+
+.chan-card.copied { border-color: var(--lime); }
+.chan-card.copied .k { color: var(--lime); }
 
 .chan-card:hover { border-color: var(--line); }
 
